@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  background-color: #f9fafb;
+}
+
+.dashboard-container {
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+h1 {
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.data-table th, .data-table td {
+  border: 1px solid #e5e7eb;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+/* FLAGGED record ka red background */
+.flagged-row {
+  background-color: #fef2f2; 
+}
+
+/* Status colors */
+.status {
+  font-weight: bold;
+}
+.status.pending {
+  color: #d97706; /* Yellow/Orange */
+}
+.status.flagged {
+  color: #dc2626; /* Red */
+}
+
+/* Button styling */
+.approve-btn {
+  background-color: #059669; /* Green */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+.approve-btn:hover {
+  background-color: #047857;
+}
+.approved-text {
+  color: #059669;
+  font-weight: bold;
+}
+.status.approved {
+  color: #059669; 
+}
