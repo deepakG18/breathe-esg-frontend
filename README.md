@@ -1,16 +1,34 @@
-# React + Vite
+# Breathe ESG - Analyst Dashboard (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This is the frontend client for the Breathe ESG data pipeline. Built with React and Vite, it serves as an interactive dashboard for Data Analysts and Sustainability Leads to review, correct, and approve multi-source ESG (Environmental, Social, and Governance) data before it is finalized for auditing.
 
-Currently, two official plugins are available:
+**Live Deployment:** [https://breathe-esg-frontend-ivory.vercel.app/]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Core Features
+* **Decoupled Architecture:** Communicates asynchronously with the Django REST API backend.
+* **Deterministic Status Workflows:** Visualizes data across three core states: `PENDING`, `FLAGGED`, and `APPROVED`.
+* **Rapid Correction UI:** Allows analysts to seamlessly fix anomalies in flagged records (e.g., zero-distance flights or missing facility IDs) via lightweight prompt interventions.
+* **Real-time Patching:** Uses `PATCH` requests to update the database state instantly without requiring full page reloads.
 
-## React Compiler
+## Tech Stack
+* **Framework:** React + Vite
+* **HTTP Client:** Axios
+* **Deployment:** Vercel Edge Network
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Local Setup
 
-## Expanding the ESLint configuration
+1. **Clone the repository:**
+   ```bash
+   git clone <https://github.com/deepakG18/breathe-esg-frontend>
+   cd breathe-esg-frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. **Install dependencies:**
+   ```bash
+   npm install
+
+3. **Run the development server:**
+   ```bash
+   npm run dev 
+    
+The application will be available at http://localhost:5173.
